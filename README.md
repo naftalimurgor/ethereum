@@ -73,8 +73,10 @@ npx hardhat ignition deploy --network sepolia ignition/modules/Counter.ts
 
 Got to metamask > Networks > add new Network:
 
+name: Ethereum Local
 1. RPC: http://127.0.0.1:8545
 2. Fill out name
 3. Symbol: GO
+
 
 - Connect dapp and simulate contract calls on the mainnet
